@@ -1,0 +1,25 @@
+.my-pic {
+    border-radius: 50% 50% 0% 50% !important;
+}
+
+.my-profile-header {
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.label {
+    font-size: 20px;
+    background-color:transparent;
+    padding: 3px;
+    margin:5px;
+}
+
+.value {
+    font-size: 14px;
+
+}
+
+.user-information-content{
+    margin-bottom:5px;
+}
